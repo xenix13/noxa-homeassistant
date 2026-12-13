@@ -10,7 +10,7 @@
           "verify_ssl": "Vérifier le certificat SSL"
         },
         "data_description": {
-          "url": "Par exemple http://192.168.1.20:8420 ou https://media.exemple.fr"
+          "url": "Par exemple {example}"
         }
       },
       "reauth_confirm": {

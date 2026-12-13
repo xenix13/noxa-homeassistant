@@ -20,6 +20,9 @@ SCHEMA = vol.Schema({
 })
 
 
+EXAMPLE_URL = "http://192.168.1.20:8420"
+
+
 def _normalize(url: str) -> str:
     url = url.strip().rstrip("/")
     return url if "://" in url else "http://" + url
@@ -54,7 +57,7 @@ class NoxaConfigFlow(ConfigFlow, domain=DOMAIN):
                     title=f"Noxa ({me.get('display_name') or me.get('username')})",
                     data={CONF_URL: url, CONF_API_KEY: user_input[CONF_API_KEY].strip(), CONF_VERIFY_SSL: verify})
         return self.async_show_form(step_id="user", data_schema=self.add_suggested_values_to_schema(SCHEMA, user_input),
-                                    errors=errors)
+                                    errors=errors, description_placeholders={"example": EXAMPLE_URL})
 
     async def async_step_reauth(self, entry_data: Mapping[str, Any]) -> ConfigFlowResult:
         return await self.async_step_reauth_confirm()
