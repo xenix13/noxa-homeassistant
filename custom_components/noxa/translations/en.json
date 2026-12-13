@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Noxa",
+        "description": "Create an API key in Noxa: Settings → Connected devices → API keys. Use an administrator's key to also see playback in progress.",
+        "data": {
+          "url": "Server address",
+          "api_key": "API key",
+          "verify_ssl": "Verify the SSL certificate"
+        },
+        "data_description": {
+          "url": "For example http://192.168.1.20:8420 or https://media.example.com"
+        }
+      },
+      "reauth_confirm": {
+        "title": "New API key",
+        "description": "The API key for {url} no longer works (it was probably deleted). Create a new one in Noxa.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the server.",
+      "invalid_auth": "This API key is not valid.",
+      "not_noxa": "This address is not a Noxa server, or it runs a version older than 5.0."
+    },
+    "abort": {
+      "already_configured": "This Noxa server is already set up.",
+      "reauth_successful": "The new key works."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "movies": {
+        "name": "Movies",
+        "unit_of_measurement": "movies"
+      },
+      "shows": {
+        "name": "Shows",
+        "unit_of_measurement": "shows"
+      },
+      "episodes": {
+        "name": "Episodes",
+        "unit_of_measurement": "episodes"
+      },
+      "active_sessions": {
+        "name": "Playing",
+        "unit_of_measurement": "streams"
+      },
+      "latest": {
+        "name": "Latest addition"
+      }
+    }
+  }
+}

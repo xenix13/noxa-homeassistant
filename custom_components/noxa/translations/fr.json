@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Se connecter à Noxa",
+        "description": "Créez une clé d'API dans Noxa : Paramètres → Appareils connectés → Clés d'API. Avec la clé d'un administrateur, les lectures en cours sont aussi visibles.",
+        "data": {
+          "url": "Adresse du serveur",
+          "api_key": "Clé d'API",
+          "verify_ssl": "Vérifier le certificat SSL"
+        },
+        "data_description": {
+          "url": "Par exemple http://192.168.1.20:8420 ou https://media.exemple.fr"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Nouvelle clé d'API",
+        "description": "La clé d'API de {url} ne fonctionne plus (elle a sans doute été supprimée). Créez-en une nouvelle dans Noxa.",
+        "data": {
+          "api_key": "Clé d'API"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre le serveur.",
+      "invalid_auth": "Cette clé d'API n'est pas valide.",
+      "not_noxa": "Cette adresse n'est pas un serveur Noxa, ou sa version est antérieure à la 5.0."
+    },
+    "abort": {
+      "already_configured": "Ce serveur Noxa est déjà configuré.",
+      "reauth_successful": "La nouvelle clé fonctionne."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "movies": {
+        "name": "Films",
+        "unit_of_measurement": "films"
+      },
+      "shows": {
+        "name": "Séries",
+        "unit_of_measurement": "séries"
+      },
+      "episodes": {
+        "name": "Épisodes",
+        "unit_of_measurement": "épisodes"
+      },
+      "active_sessions": {
+        "name": "Lectures en cours",
+        "unit_of_measurement": "lectures"
+      },
+      "latest": {
+        "name": "Dernier ajout"
+      }
+    }
+  }
+}
